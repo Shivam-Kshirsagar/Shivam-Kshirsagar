@@ -4,7 +4,7 @@
 I'm a passionate Full Stack Web Developer focused on building responsive, scalable, and user-friendly web applications .
 ## 👨‍💻 About Me
 
-- 💻 Full Stack Web Developer
+- 💻 Full Stack Web Developer...
 - ⚛️ React.js & modern frontend development.
 - 🟢 Node.js & Express.js.
 - 🍃 MongoDB & REST APIs.
