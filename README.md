@@ -18,7 +18,7 @@ I'm a passionate Full Stack Web Developer focused on building responsive, scalab
 
 **B.Sc. Computer Science** — Samarth College of Computer Science, Belhe, Pune | **2025–2028.**
 
-## 🌐 Connect With Me
+## 🌐 Connect With Me.
 
 - 💼 **LinkedIn:** https://www.linkedin.com/in/shivam-kshirsagar-sk72/
 - 🐙 **GitHub:** https://github.com/Shivam-Kshirsagar
