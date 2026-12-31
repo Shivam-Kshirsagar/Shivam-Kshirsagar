@@ -1,7 +1,7 @@
-# 👋 Hi, I'm Shivam Kshirsagar..
+# 👋 Hi, I'm Shivam Kshirsagar
 
-### 🚀 Full Stack Developer | MERN Stack Developer...
-I'm a passionate Full Stack Web Developer focused on building responsive, scalable, and user-friendly web applications .
+### 🚀 Full Stack Developer | MERN Stack Developer
+I'm a passionate Full Stack Web Developer focused on building responsive, scalable, and user-friendly web applications
 ## 👨‍💻 About Me
 
 - 💻 Full Stack Web Developer...
